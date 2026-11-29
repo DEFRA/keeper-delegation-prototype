@@ -36,6 +36,35 @@
 
     <p class="govuk-body"><a class="govuk-link" href="/">See the email addresses you can use</a></p>
 
+    {# Prototype only: one-click sign in for demos. Each button posts the
+       email address, exactly as if it had been typed in the box above #}
+    {% set personas = [
+      ["Jane Smith", "jane.smith@example.com", "CPH holder, Hillside Farm Ltd"],
+      ["Tom Brown", "tom.brown@example.com", "Delegate for 2 businesses"],
+      ["Josh Reid", "josh.reid@example.com", "Delegate on 12 holdings"],
+      ["Priya Patel", "priya.patel@example.com", "Invited, not accepted"],
+      ["Kate Lowe", "kate.lowe@example.com", "Invitation expired"],
+      ["David Wright", "david.wright@example.com", "CPH holder, 18 holdings"],
+      ["Mary Evans", "mary.evans@example.com", "CPH holder, first sign in"],
+      ["Sam Jones", "sam.jones@example.com", "Keeper administrator"],
+      ["Lucy Hart", "lucy.hart@example.com", "Mixed roles"],
+      ["Alan Green", "alan.green@example.com", "CPH holder and a delegate"],
+      ["Emma Clark", "emma.clark@example.com", "Keeper administrator, 6 holdings"]
+    ] %}
+    <div class="app-quick-sign-in">
+      <h2 class="govuk-heading-s govuk-!-margin-bottom-2">Prototype only: sign in as</h2>
+      <form method="post" novalidate>
+        <ul class="app-quick-sign-in__list" role="list">
+          {% for p in personas %}
+          <li>
+            <button type="submit" name="signInEmail" value="{{ p[1] }}" class="govuk-button govuk-button--secondary govuk-!-margin-bottom-1" data-module="govuk-button">{{ p[0] }}</button>
+            <span class="govuk-body-s app-table-secondary">{{ p[2] }}</span>
+          </li>
+          {% endfor %}
+        </ul>
+      </form>
+    </div>
+
   </div>
 </div>
 

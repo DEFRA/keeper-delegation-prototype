@@ -123,3 +123,25 @@
 .app-task-card__email {
   overflow-wrap: anywhere;
 }
+
+// One-click sign in for demos (sign-in page, prototype only)
+.app-quick-sign-in {
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid #b1b4b6;
+}
+
+.app-quick-sign-in__list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 15px 20px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.app-quick-sign-in__list li {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
