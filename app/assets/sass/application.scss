@@ -145,3 +145,14 @@
   flex-direction: column;
   align-items: flex-start;
 }
+
+// Role summary on the start page (prototype only)
+.app-role-summary {
+  margin-top: 30px;
+  padding-top: 30px;
+  border-top: 1px solid #b1b4b6;
+}
+
+.app-role-summary__intro {
+  max-width: 40em;
+}

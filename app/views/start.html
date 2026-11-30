@@ -26,4 +26,33 @@
   </div>
 </div>
 
+{# Prototype only: a quick reference for walkthroughs, not part of the service #}
+<div class="govuk-grid-row app-role-summary">
+  <div class="govuk-grid-column-full">
+    <strong class="govuk-tag govuk-tag--grey govuk-!-margin-bottom-2">Prototype only</strong>
+    <h2 class="govuk-heading-m">See what each role can do</h2>
+    <p class="govuk-body app-role-summary__intro">Roles are given per holding. A person has one role on each holding, so they can be a keeper administrator on one holding and a delegate on another.</p>
+
+    {{ govukTable({
+      firstCellIsHeader: true,
+      head: [
+        { text: "" },
+        { text: "CPH holder" },
+        { text: "Keeper administrator" },
+        { text: "Delegate" }
+      ],
+      rows: [
+        [{ text: "How they get the role" }, { text: "Automatically, matched to their CPH record in SAM" }, { text: "Appointed by a CPH holder or keeper administrator" }, { text: "Appointed by a CPH holder or keeper administrator" }],
+        [{ text: "Work on livestock records" }, { text: "Yes" }, { text: "Yes" }, { text: "Yes, on the holdings they have been given" }],
+        [{ text: "See who has access" }, { text: "Yes" }, { text: "Yes" }, { text: "Only their own access" }],
+        [{ text: "Invite people, change roles and remove access" }, { text: "Yes, on every holding" }, { text: "Yes, on the holdings they manage" }, { text: "No" }],
+        [{ text: "See Activity and access history" }, { text: "Yes" }, { text: "Yes" }, { text: "No" }],
+        [{ text: "Can have their role removed by someone else" }, { text: "No" }, { text: "Yes" }, { text: "Yes" }]
+      ]
+    }) }}
+
+    <p class="govuk-body-s">A CPH holder on their own business can also be a keeper administrator or delegate on someone else’s.</p>
+  </div>
+</div>
+
 {% endblock %}
